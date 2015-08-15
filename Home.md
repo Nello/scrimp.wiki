@@ -3,6 +3,7 @@
     <col width="33%">
     <col width="33%">
     <col width="33%">
+<col width="1%">
   </colgroup>
   <tr>
     <th>ISBN</th>
