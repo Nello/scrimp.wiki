@@ -1,6 +1,6 @@
-<table border="1" width="100%">
+<table border="1" >
   <tr>
-    <th>Name</th>
+    <th width="50%">Name</th>
     <th colspan="2">Telephone</th>
   </tr>
 <tr>
