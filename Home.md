@@ -9,7 +9,7 @@
     <th>ISBN</th>
     <th>Title</th>
     <th>Price</th>
-<th>Fish</th>
+    <th></th>
   </tr>
   <tr>
     <td>3476896</td>
