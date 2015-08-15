@@ -1,4 +1,4 @@
-<table color="grey">
+<table color="0x888888">
   <tr>
     <td>Jill</td>
     <td>Smith</td> 
