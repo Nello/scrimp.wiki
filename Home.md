@@ -4,10 +4,10 @@
     <col width="33%">
     <col width="50%">
   </colgroup>
-  <tr border="0">
-    <th border="0">ISBN</th>
-    <th border="0">Title</th>
-    <th border="0">Price</th>
+  <tr>
+    <th>ISBN</th>
+    <th>Title</th>
+    <th>Price</th>
   </tr>
   <tr>
     <td>3476896</td>
