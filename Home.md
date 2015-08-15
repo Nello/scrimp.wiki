@@ -1,15 +1,13 @@
 <table border="0" width="100%">
   <colgroup border="0" width="100%">
-    <col width="33%">
+    <col width="34%">
     <col width="33%">
     <col width="34%">
-    <col width="1%">
   </colgroup>
-  <tr>
-    <th>ISBN</th>
-    <th>Title</th>
-    <th>Price</th>
-    <th></th>
+  <tr border="0">
+    <th border="0">ISBN</th>
+    <th border="0">Title</th>
+    <th border="0">Price</th>
   </tr>
   <tr>
     <td>3476896</td>
