@@ -1,4 +1,7 @@
 <table border="1" width="100%">
+   <colgroup>
+    
+</colgroup>
 <tr>
     <td>Jill</td>
     <td>Smith</td> 
