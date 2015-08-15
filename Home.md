@@ -1,6 +1,6 @@
 <table>
   <colgroup>
-    <col span="2" style="background-color:red">
+    <col span="2" color="red">
     <col style="background-color:yellow">
   </colgroup>
   <tr>
