@@ -2,7 +2,7 @@
   <colgroup width="100%">
     <col width="33%">
     <col width="33%">
-    <col width="33%">
+    <col width="34%">
     <col width="1%">
   </colgroup>
   <tr>
