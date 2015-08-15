@@ -1,5 +1,5 @@
 <table border="0" width="100%">
-  <colgroup width="100%">
+  <colgroup border="0" width="100%">
     <col width="33%">
     <col width="33%">
     <col width="34%">
