@@ -4,7 +4,7 @@
     <col width="33%">
     <col width="33%">
   </colgroup>
-  <tr>
+  <tr border="0">
     <th>ISBN</th>
     <th>Title</th>
     <th>Price</th>
