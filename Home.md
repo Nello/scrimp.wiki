@@ -1,7 +1,8 @@
 <table border="1" width="100%">
-   <colgroup>
-    
-</colgroup>
+  <tr>
+    <th>Name</th>
+    <th colspan="2">Telephone</th>
+  </tr>
 <tr>
     <td>Jill</td>
     <td>Smith</td> 
