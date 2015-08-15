@@ -1,5 +1,5 @@
-<table width="1000">
-  <tr>
+<table border="1" style="width:100%"
+<tr>
     <td>Jill</td>
     <td>Smith</td> 
     <td>50</td>
