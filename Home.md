@@ -1,4 +1,4 @@
-<table width="1000%">
+<table width="1000">
   <tr>
     <td>Jill</td>
     <td>Smith</td> 
