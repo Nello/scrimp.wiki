@@ -1,4 +1,4 @@
-<table border="2">
+<table border="0">
   <colgroup>
     <col size="200" color="red">
     <col align="right">
