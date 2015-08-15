@@ -1,11 +1,14 @@
-# Title
+``html
+<h2>Example of code</h2>
 
-This is some text.
-
-<div class="toggle-hide">
-## Hidden section
-
-A hidden paragraph.
-</div>
-
-This text is visible.
+<pre>
+    <div class="container">
+        <div class="block two first">
+            <h2>Your title</h2>
+            <div class="wrap">
+            //Your content
+            </div>
+        </div>
+    </div>
+</pre>
+```
