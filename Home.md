@@ -1,15 +1,16 @@
-<table border="1" color="FF0000">
-  <colgroup border="0">
-    <col size="200" color="red">
-    <col align="right">
+<table border="1" width="0">
+  <colgroup>
+    <col span="2" width="50%" border="0">
+    <col width="25%" border="0">
+    <col width="25%" border="0">
   </colgroup>
-  <tr border="0">
+  <tr>
     <th>ISBN</th>
     <th>Title</th>
     <th>Price</th>
   </tr>
   <tr>
-    <td border="0">3476896</td>
+    <td>3476896</td>
     <td>My first HTML</td>
     <td>$53</td>
   </tr>
