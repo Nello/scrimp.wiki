@@ -1,4 +1,4 @@
-<table border="0" width="100%">
+<table border="2" width="100%">
   <colgroup>
     <col width="34%">
     <col width="33%">
