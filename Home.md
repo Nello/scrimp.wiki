@@ -1,7 +1,7 @@
 <table border="0" width="0">
   <colgroup>
     <col span="2" width="50%">
-    <col width="25%">
+    <col width="50%">
     <col width="25%">
   </colgroup>
   <tr>
