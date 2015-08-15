@@ -3,7 +3,7 @@
     <col size="200" color="red">
     <col align="right">
   </colgroup>
-  <tr>
+  <tr border="0">
     <th>ISBN</th>
     <th>Title</th>
     <th>Price</th>
