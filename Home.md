@@ -2,7 +2,7 @@
   <colgroup border="0" width="100%">
     <col width="34%">
     <col width="33%">
-    <col width="34%">
+    <col width="50%">
   </colgroup>
   <tr border="0">
     <th border="0">ISBN</th>
