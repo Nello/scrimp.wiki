@@ -12,7 +12,7 @@
     <th></th>
   </tr>
   <tr>
-    <td border="1">3476896</td>
+    <td>3476896</td>
     <td>My first HTML</td>
     <td>$53</td>
   </tr>
