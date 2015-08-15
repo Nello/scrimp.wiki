@@ -1,7 +1,7 @@
 <table>
   <colgroup>
     <col span="2" color="red">
-    <col style="background-color:yellow">
+    <col align="right">
   </colgroup>
   <tr>
     <th>ISBN</th>
