@@ -20,3 +20,4 @@
     <td>$49</td>
   </tr>
 </table>
+<span style="color:blue">blue</span>
