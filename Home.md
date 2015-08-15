@@ -1,16 +1,16 @@
-<table border="1" >
+<table>
+  <colgroup>
+    <col span="2" style="background-color:red">
+    <col style="background-color:yellow">
+  </colgroup>
   <tr>
-    <th width="50%">Name</th>
-    <th colspan="2">Telephone</th>
-  </tr>
-<tr>
-    <td>Jill</td>
-    <td>Smith</td> 
-    <td>50</td>
+    <th>ISBN</th>
+    <th>Title</th>
+    <th>Price</th>
   </tr>
   <tr>
-    <td>Eve</td>
-    <td>Jackson</td> 
-    <td>94</td>
+    <td>3476896</td>
+    <td>My first HTML</td>
+    <td>$53</td>
   </tr>
 </table>
